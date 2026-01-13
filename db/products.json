@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "iphone16",
+        "price": 12060,
+        "color": "black",
+        "count": 1,
+        "createdAt": "1/13/2026, 10:57:59 AM"
+    },
+    {
+        "id": 2,
+        "name": "iphone14",
+        "price": 1200,
+        "color": "black",
+        "count": 2,
+        "createdAt": "1/13/2026, 10:58:15 AM"
+    },
+    {
+        "id": 3,
+        "name": "iphone16",
+        "price": 12060,
+        "color": "black",
+        "count": 3,
+        "createdAt": "1/13/2026, 10:58:26 AM"
+    }
+]
